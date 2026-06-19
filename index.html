@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Mi Página Bonita</title>
+
+<style>
+
+body{
+    background-color:#f8e8ff;
+    font-family:Arial, sans-serif;
+    text-align:center;
+    padding:20px;
+}
+
+@keyframes colores {
+    0% { color: #ffb6c1; }
+    25% { color: #d8b4fe; }
+    50% { color: #a5b4fc; }
+    75% { color: #86efac; }
+    100% { color: #f9a8d4; }
+}
+
+h1{
+    animation: colores 3s infinite;
+}
+
+img{
+    border-radius:20px;
+}
+
+video{
+    border-radius:20px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>¡Bienvenidos a mi página web!</h1>
+
+<h2>Mi primer proyecto HTML</h2>
+
+<p>Esta es mi imagen:</p>
+
+<img src="mi-foto.jpg" width="300" alt="Mi foto">
+
+<p>Este es mi video:</p>
+
+<video width="300" controls>
+    <source src="mi-video.mp4" type="video/mp4">
+    Tu navegador no soporta video.
+</video>
+
+<p>Este es mi audio:</p>
+
+<audio controls>
+    <source src="mi-musicaa.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio.
+</audio>
+
+</body>
+
+</html>
